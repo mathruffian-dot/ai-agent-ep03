@@ -9,3 +9,4 @@ Pillow==12.3.0
 matplotlib==3.11.0
 qrcode[pil]==8.2
 markitdown[pdf,docx,pptx,xlsx]==0.1.6
+pandas==3.0.3
