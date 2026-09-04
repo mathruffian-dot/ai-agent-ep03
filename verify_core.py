@@ -19,6 +19,7 @@ MODULES = {
     "matplotlib": "matplotlib",
     "qrcode": "qrcode",
     "markitdown": "markitdown",
+    "pandas": "pandas",
 }
 
 
